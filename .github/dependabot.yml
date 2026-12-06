@@ -16,22 +16,27 @@ updates:
       include: "scope"
     groups:
       mui:
+        update-types: ["minor", "patch"]
         patterns:
           - "@mui/*"
           - "@emotion/*"
       firebase:
+        update-types: ["minor", "patch"]
         patterns:
           - "firebase"
           - "@firebase/*"
       react:
+        update-types: ["minor", "patch"]
         patterns:
           - "react"
           - "react-dom"
           - "react-router*"
       testing:
+        update-types: ["minor", "patch"]
         patterns:
           - "@testing-library/*"
       dev-dependencies:
+        update-types: ["minor", "patch"]
         dependency-type: "development"
     ignore:
       # Major bumps for these require coordinated migration work — handle manually.
